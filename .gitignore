@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+data/uploads/*
+storage/faiss_index/*
+storage/metadata/*
+!data/uploads/.gitkeep
+!storage/faiss_index/.gitkeep
+!storage/metadata/.gitkeep
